@@ -17,7 +17,11 @@
 
 ## 🎬 Video Demo
 
-<!-- Is line ko delete karke apni video yahan drag & drop karo (GitHub web editor mein) -->
+
+
+https://github.com/user-attachments/assets/9cb607a6-f7ad-40d7-a7d5-51cbcdc177e7
+
+
 
 ## ✨ Features
 
@@ -62,7 +66,7 @@ Then open `http://localhost:PORT` in your browser.
 ## 👨‍💻 Team
 
 - [Mueed Ahmed Khan](https://github.com/mueedak)
-- Nauman Saleem Mirza
+- [Nauman Saleem Mirza](https://github.com/naumansaleemirza)
 - Muhammad Haseeb Tariq
 
 ## 🙏 Acknowledgements
